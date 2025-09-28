@@ -49,3 +49,12 @@ mkdir -p logs/health logs/backup logs/security reports/health_reports reports/se
 ```
 crontab crontab/crontab.example
 ```
+## Files overview
+
+See `scripts/` for bash scripts. Each script writes logs into logs/ and reports into reports/.
+
+## Notes
+
+- Keep `config/*.conf` out of git. Add this repo's `.gitignore` to exclude them.
+
+- Test scripts manually before enabling via cron.
