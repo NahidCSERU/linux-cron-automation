@@ -1,0 +1,4 @@
+# Slack/Discord webhook (example)
+WEBHOOK_URL=https://hooks.slack.com/services/XXXXX/XXXXX/XXXXXXXX
+# Channel or additional meta (optional)
+NOTIFY_CHANNEL="#ops"

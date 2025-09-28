@@ -1,0 +1,10 @@
+# DB config (example) - DO NOT COMMIT real credentials
+DB_HOST=localhost
+DB_PORT=3306
+DB_USER=root
+DB_PASS=your_db_password_here
+DB_NAME=your_database_name_here
+
+# Backup retention (days)
+BACKUP_RETENTION_DAYS=7
+BACKUP_DIR=./logs/backup

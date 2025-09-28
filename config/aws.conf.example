@@ -1,0 +1,5 @@
+# AWS S3 config (example)
+# Make sure `aws configure` done OR provide env vars AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY
+S3_BUCKET=s3://your-bucket-name
+S3_PREFIX=backups/linux-cron-automation
+AWS_CLI_PATH=aws
