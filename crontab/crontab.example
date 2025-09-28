@@ -1,0 +1,17 @@
+# crontab entries for linux-cron-automation
+# Edit paths if you placed repo elsewhere: use absolute paths
+
+# System health every 5 minutes
+*/5 * * * * /home/halcyon/Desktop/Portfolio/linux-cron-automation/scripts/system_health.sh >> /home/halcyon/Desktop/Portfolio/linux-cron-automation/logs/health/system_health.log 2>&1
+
+# Daily MySQL backup at 02:00
+0 2 * * * /home/halcyon/Desktop/Portfolio/linux-cron-automation/scripts/backup_mysql.sh >> /home/halcyon/Desktop/Portfolio/linux-cron-automation/logs/backup/backup.log 2>&1
+
+# Daily log rotation at 03:00
+0 3 * * * /home/halcyon/Desktop/Portfolio/linux-cron-automation/scripts/log_rotate.sh >> /home/halcyon/Desktop/Portfolio/linux-cron-automation/logs/backup/log_rotate.log 2>&1
+
+# Sync logs/backups to S3 every day at 04:00
+0 4 * * * /home/halcyon/Desktop/Portfolio/linux-cron-automation/scripts/s3_sync.sh >> /absolute/path/to/linux-cron-automation/logs/backup/s3_sync.log 2>&1
+
+# Weekly security audit Sunday at 05:00
+0 5 * * 0 /home/halcyon/Desktop/Portfolio/linux-cron-automation/scripts/security_audit.sh >> /home/halcyon/Desktop/Portfolio/linux-cron-automation/logs/security/security_audit.log 2>&1
